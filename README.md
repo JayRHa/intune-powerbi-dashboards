@@ -24,6 +24,8 @@ Power BI Dashboards turns endpoint or operational data into dashboards and repor
 
 ## Quickstart
 
+Try the [synthetic relationship check](docs/sample-query.pq) in a blank Power Query query using Advanced Editor. Two enrollment activities share one date. Expect two rows, one day and one noncompliant device with a reason. This standalone example leaves the PBIX and its source credentials untouched.
+
 1. Review the project context and workflow below.
 2. Clone the repository:
 
@@ -50,6 +52,10 @@ flowchart LR
 
 ![IntuneDashboard](https://github.com/JayRHa/intune-powerbi-dashboards/blob/main/assets/IntuneDashboard.png)
 
+## Refresh troubleshooting
+
+See the [refresh and compliance troubleshooting guide](docs/troubleshooting.md) for duplicate-key relationships, `0x80040E4E` diagnosis and per-setting compliance details. The guide does not imply the PBIX has been rebuilt or tenant-tested.
+
 ## License
 
 This project is available under the terms in [LICENSE](LICENSE).
@@ -59,7 +65,3 @@ This project is available under the terms in [LICENSE](LICENSE).
 
 [Articles and guides](https://jannikreinhard.com/) · [Repository index](https://github.com/JayRHa/.github/blob/main/REPOSITORIES.md)
 <!-- jr-brand-footer:end -->
-
-## Refresh troubleshooting
-
-See the [refresh and compliance troubleshooting guide](docs/troubleshooting.md) for duplicate-key relationships, `0x80040E4E` diagnosis and per-setting compliance details. The guide does not imply the PBIX has been rebuilt or tenant-tested.
