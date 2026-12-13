@@ -39,6 +39,10 @@ The device's summary compliance flag cannot explain which setting failed. A deta
 
 This requires a separate authenticated Graph data source (and pagination), appropriate Intune read permissions/RBAC, and a refresh strategy supported by Power BI Service. Never embed access tokens or client secrets in the PBIX. The provided binary does not gain this capability just by adding a calculated column. Warehouse and live Graph snapshots can also differ in freshness; show their refresh timestamps.
 
+### Sample acceptance check
+
+The [offline query](sample-query.pq) must keep both devices on 15 March 2026. Filter to Noncompliant and expect only DEMO-2, policy Laptop baseline, setting Encryption, reason Encryption required. For a live refresh error, record the first failing table, query step, inner error and Power BI build before changing the model. Remove customer identifiers from screenshots.
+
 ## Sources
 
 - [Power BI relationship cardinality and filtering](https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-relationships-understand)

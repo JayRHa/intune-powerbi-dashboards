@@ -1,7 +1,7 @@
 let
     Dates = #table({"dateKey", "day"}, {{20260315, #date(2026, 3, 15)}}),
-    Activities = #table({"dateKey", "device", "reason"}, {
-        {20260315, "DEMO-1", null}, {20260315, "DEMO-2", "Encryption required"}
+    Activities = #table({"dateKey", "device", "policy", "setting", "status", "reason"}, {
+        {20260315, "DEMO-1", "Laptop baseline", "Encryption", "Compliant", null}, {20260315, "DEMO-2", "Laptop baseline", "Encryption", "Noncompliant", "Encryption required"}
     }),
     Joined = Table.NestedJoin(Activities, {"dateKey"}, Dates, {"dateKey"}, "dates"),
     Expanded = Table.ExpandTableColumn(Joined, "dates", {"day"}),
